@@ -1,0 +1,7 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+version: 3
+
+project:
+  id: lightspark/lightspark-crypto-uniffi
+  name: lightspark-crypto-uniffi
+  url: https://github.com/lightsparkdev/lightspark-crypto-uniffi

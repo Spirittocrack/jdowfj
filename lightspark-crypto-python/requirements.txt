@@ -1,0 +1,5 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+semantic-version~=2.9.0
+typing_extensions~=4.0.1
+setuptools~=67.4.0
+wheel~=0.38.4
